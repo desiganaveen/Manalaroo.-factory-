@@ -1,0 +1,2 @@
+# Manalaroo.-factory-
+Factory details 
